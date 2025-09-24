@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="shortcut icon" href="img/logo.webp" type="image/x-icon">
+  <title>Aprenda Git e GitHub</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/efeitos.css">
+</head>
+
+<body class="text-neutral-50 font-sans relative z-10">
+
+  <!-- Background com icones animados-->
+  <div class="fixed w-screen h-screen z-0 bg-slate-950 pointer-events-none">
+    <div class="absolute -bottom-5 left-1/2 anima-icones1"><img src="img/icon-git.svg" alt=""></div>
+    <div class="absolute top-32 right-16 anima-icones2"><img src="img/icon-git.svg" alt=""></div>
+    <div class="absolute bottom-10 left-24 anima-icones3"><img src="img/icon-git.svg" alt=""></div>
+    <div class="absolute bottom-20 right-32 anima-icones4"><img src="img/icon-git.svg" alt=""></div>
+    <div class="absolute top-1/2 left-1/3 anima-icones5"><img src="img/icon-git.svg" alt=""></div>
+    <div class="absolute bottom-2/4 right-1/4 anima-icones6"><img src="img/icon-git.svg" alt=""></div>
+
+    <div class="absolute top-32 left-1/2 anima-icones1"><img src="img/icon-github.svg" alt=""></div>
+    <div class="absolute bottom-5 right-2/3 anima-icones2"><img src="img/icon-github.svg" alt=""></div>
+    <div class="absolute top-2/4 right-10 anima-icones3"><img src="img/icon-github.svg" alt=""></div>
+    <div class="absolute bottom-1/2 left-10 anima-icones4"><img src="img/icon-github.svg" alt=""></div>
+    <div class="absolute top-32 left-1/4 anima-icones5"><img src="img/icon-github.svg" alt=""></div>
+    <div class="absolute bottom-32 right-1/3 anima-icones6"><img src="img/icon-github.svg" alt=""></div>
+  </div>
+
+  <!-- Header -->
+  <header class="flex w-full justify-center bg-neutral-50 bg-opacity-5 backdrop-blur-md">
+    <div class="flex justify-between px-4 py-2 w-[1440px]">
+      <picture class="w-16">
+        <img src="img/logo.webp" alt="" class="rounded-sm">
+      </picture>
+      <nav class="flex items-center text-lg">
+        <ul class="flex gap-8">
+          <li class="shake cursor-pointer">Origem</li>
+          <li class="shake cursor-pointer">Recursos</li>
+          <li class="shake cursor-pointer">Comandos</li>
+          <li class="shake cursor-pointer">Copilot</li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Conteúdo principal -->
+  <main class="relative z-10 mx-auto">
+    <div class="bg-[url(img/git-github.jpg)] w-[1000px] h-[150px] mx-auto bg-cover bg-center my-16 rounded-md"></div>
+
+    <section>
+      <h2 class="uppercase text-6xl font-bold mb-6 w-max mx-auto mt-28">Origem</h2>
+      <div class="dark-bg w-full py-16 mb-2">
+        <div class="flex mx-auto w-[1200px] items-center gap-20">
+          <div>
+            <h3 class="text-3xl font-semibold mb-4 git-orange">A revolução do controle de versão</h3>
+            <p class="text-lg">Durante anos, o projeto do kernel Linux, liderado por Linus Torvalds, usava métodos
+              manuais para gerenciar
+              alterações no código, como enviar patches por e-mail. Isso funcionava, mas era trabalhoso e propenso a
+              erros.
+              Em
+              2002, a comunidade passou a usar uma ferramenta chamada BitKeeper, um sistema de controle de versão
+              distribuído,
+              moderno para a época. O problema era que, apesar da ferramenta ser gratuita para projetos de código
+              aberto,
+              a
+              comunidade não gostava da idéia de uma ferramenta fechada. A situação piorou em 2005, quando um
+              desenvolvedor
+              da
+              comunidade foi acusado de tentar reverter a engenharia do BitKeeper, e como resposta, a empresa revogou o
+              acesso
+              gratuito ao software. Esse rompimento foi o estopim. Linus Torvalds, inconformado com a dependência de uma
+              ferramenta proprietária, decidiu criar uma alternativa livre, rápida e distribuída. Em poucas semanas,
+              nasceu
+              o
+              Git.</p>
+          </div>
+          <picture class="">
+            <img src="img/linus.webp" alt="" class="rounded-sm mx-auto w-[1900px]">
+          </picture>
+        </div>
+      </div>
+      <div class="dark-bg w-full py-16">
+        <div class="flex mx-auto w-[1200px] gap-20 items-center">
+          <picture class="">
+            <img src="img/gh-devs.jpg" alt="" class=" w-[2000px] rounded-sm mx-auto">
+          </picture>
+          <div>
+            <h3 class="text-3xl font-semibold mb-4 git-orange text-right">O lar da colaboração</h3>
+            <p class="text-lg text-right">Em 2008, três desenvolvedores — Tom Preston-Werner, Chris Wanstrath e PJ Hyett
+              —
+              perceberam que o Git, apesar
+              de poderoso, ainda era difícil de usar para muitos. Eles decidiram criar uma plataforma que tornasse o Git
+              acessível, social e colaborativo. Assim nasceu o GitHub. Ele transformou o controle de versão em uma
+              experiência comunitária.
+              Com ele, desenvolvedores podiam: hospedar projetos, compartilhar o código, trabalhar em equipe e criar
+              perfis
+              que
+              funcionavam como portfólios profissionais. O sucesso foi tão grande que GitHub se tornou o lar de milhões
+              de
+              projetos — de aplicativos simples a sistemas operacionais, passando por bibliotecas, sites, jogos, e muito
+              mais.
+              Em 2018, a Microsoft adquiriu o GitHub, reforçando seu papel como a principal plataforma de
+              desenvolvimento
+              colaborativo do mundo.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    <h2 class="uppercase text-6xl font-bold mb-6 mt-28 w-max mx-auto">Recursos</h2>
+    <section>
+      <div class="dark-bg w-full py-16 mb-2">
+        <div class="flex mx-auto w-[1200px] items-center gap-20">
+          <div>
+            <h3 class="text-3xl font-semibold mb-4 git-orange">O que é Git?</h3>
+            <p class="text-lg">Git é um sistema de controle de versões distribuído. Isso significa que cada
+              desenvolvedor tem uma cópia completa do projeto, com todo o histórico de alterações. Ele permite salvar
+              versões do código, como se fossem "checkpoints", trabalhar offline, sincronizar com outros desenvolvedores
+              usando repositórios remotos. Ao iniciar o git no seu projeto, é criada uma pasta oculta chamada .git, esse
+              diretório contém todos os arquivos e metadados que o Git usa para rastrear alterações, como histórico de
+              commits, branches, configurações, etc. A partir desse momento, você pode utilizar dos comandos disponiveis
+              para versionar seu código. É importante lembrar que o git não se conecta automaticamente a um repositório
+              remoto, isso deve ser feito pelo usuário.</p>
+          </div>
+        </div>
+      </div>
+      <div class="dark-bg w-full py-16 mb-2">
+        <div class="flex mx-auto w-[1200px] items-center gap-20">
+          <div>
+            <h3 class="text-3xl font-semibold mb-4 git-orange text-right">O que é GitHub?</h3>
+            <p class="text-lg text-right">O GitHub é uma plataforma de hospedagem de código-fonte que utiliza o Git como
+              sistema de controle de versões. Além de armazenar projetos, ele oferece uma série de recursos que
+              facilitam a colaboração, automação e gerenciamento de software.</p>
+            <ul class="text-right mt-8 text-lg">
+              <li>
+                <h4 class="git-orange">Repositórios</h4>
+                <p class="mb-4">Cada projeto no GitHub é armazenado em um repositório, que pode ser público ou privado.
+                  Os
+                  repositórios contêm arquivos, histórico de versões, documentação e podem ser clonados para máquinas
+                  locais.</p>
+              </li>
+              <li>
+                <h4 class="git-orange">Branches e Pull Requests</h4>
+                <p class="mb-4">GitHub permite criar branches para desenvolver funcionalidades isoladas. Quando prontas,
+                  essas
+                  alterações podem ser integradas ao código principal por meio de pull requests, que facilitam a revisão
+                  e aprovação colaborativa.
+                </p>
+              </li>
+              <li>
+                <h4 class="git-orange">Issues</h4>
+                <p class="mb-4">Sistema de rastreamento de problemas e tarefas. É possível abrir uma issue para reportar
+                  bugs,
+                  sugerir melhorias ou organizar o trabalho em equipe.
+                </p>
+              </li>
+              <li>
+                <h4 class="git-orange">Actions</h4>
+                <p class="mb-4">GitHub Actions permite automatizar fluxos de trabalho, como testes, builds e deploys.
+                </p>
+              </li>
+              <li>
+                <h4 class="git-orange">Wiki e ReadMe</h4>
+                <p class="mb-4">Cada repositório pode ter uma Wiki para documentação detalhada e um arquivo README para
+                  apresentar o
+                  projeto, instruções de uso e informações relevantes.</p>
+              </li>
+              <li>
+                <h4 class="git-orange">Segurança e Controle</h4>
+                <p class="mb-4">GitHub oferece ferramentas de segurança como escaneamento de vulnerabilidades, controle
+                  de acesso por
+                  equipes, autenticação em dois fatores e permissões granulares.</p>
+              </li>
+              <li>
+                <h4 class="git-orange">Insights e Estatísticas</h4>
+                <p class="mb-4">Visualizações sobre contribuições, commits, tempo de resposta em issues e pull requests
+                  ajudam a
+                  entender o desempenho e a atividade do projeto.</p>
+              </li>
+              <li>
+                <h4 class="git-orange">GitHub Pages</h4>
+                <p class="mb-4">Permite publicar sites estáticos diretamente a partir de um repositório, ideal para
+                  portfólios, blogs
+                  ou documentação técnica.</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="dark-bg w-full py-16 mb-2">
+        <div class="flex mx-auto w-[1200px] items-center gap-20">
+          <div>
+            <h3 class="text-3xl font-semibold mb-4 git-orange">Mais sobre branches</h3>
+            <p class="text-lg mb-8">Branches são um dos recursos mais poderosos e essenciais do Git. Elas permitem que
+              desenvolvedores criem ambientes isolados dentro de um projeto para trabalhar em novas funcionalidades,
+              correções de bugs ou experimentos, sem interferir diretamente no código principal. Uma branch é como uma
+              linha paralela de desenvolvimento. Por padrão, todo repositório começa com uma branch principal chamada
+              main (ou master). A partir dela, você pode criar outras branches para desenvolver partes específicas do
+              projeto.
+            </p>
+            <picture class="w-[1200px]">
+              <img src="img/branches.webp" alt="" class="w-[800px] mx-auto">
+            </picture>
+          </div>
+        </div>
+      </div>
+      <div class="dark-bg w-full py-16 mb-2">
+        <div class="flex mx-auto w-[1200px] items-center gap-20">
+          <div>
+            <h3 class="text-3xl font-semibold mb-4 git-orange text-right">Mais sobre o GitHub Pages</h3>
+            <p class="text-lg text-right">GitHub Pages é um recurso gratuito do GitHub que permite publicar sites
+              estáticos diretamente a partir de um repositório. É ideal para portfólios, blogs, documentação de projetos
+              ou qualquer conteúdo que não dependa de servidor dinâmico. Algumas vantagens são a integração direta com o
+              github, ou seja, ao fazer uma alteração o site também é alterado, domínio personalizado, você pode usar
+              seu próprio domínio, e HTTPS automático para segurança. A ativação é simples, basta criar um repositório
+              no GitHub, ir em Settings > Pages, escolher a branch principal e pronto.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section>
+      <h2 class="uppercase text-6xl font-bold mb-6 w-max mx-auto mt-28">Comandos</h2>
+      <div class="dark-bg w-full py-16 mb-2">
+        <div class="flex mx-auto w-[1200px] items-center gap-20">
+          <div class="flex justify-between w-[1200px]">
+            <div>
+              <h3 class="text-3xl font-semibold mb-4 git-orange">Comandos do Git</h3>
+              <ul>
+                <li class="text-lg"><span class="font-mono git-orange">git config: </span>Configura o nome e o e-mail do
+                  usuário.</li>
+                <li class="text-lg"><span class="font-mono git-orange">git init: </span>Inicializa um novo repositório
+                  Git.</li>
+                <li class="text-lg"><span class="font-mono git-orange">git clone: </span>Clona um repositório remoto
+                </li>
+                <li class="text-lg"><span class="font-mono git-orange">git status: </span>Mostra o status dos arquivos.
+                </li>
+                <li class="text-lg"><span class="font-mono git-orange">git add: </span>Adiciona arquivos ao staging</li>
+                <li class="text-lg"><span class="font-mono git-orange">git commit: </span>Salva alterações com uma
+                  mensagem</li>
+                <li class="text-lg"><span class="font-mono git-orange">git log: </span>Exibe o histórico de commits</li>
+                <li class="text-lg"><span class="font-mono git-orange">git push: </span>Envia alterações para o GitHub.
+                </li>
+                <li class="text-lg"><span class="font-mono git-orange">git pull: </span>Atualiza o repositório local.
+                </li>
+                <li class="text-lg"><span class="font-mono git-orange">git branch: </span>Lista ou cria branches.</li>
+                <li class="text-lg"><span class="font-mono git-orange">git checkout: </span>Muda de branche.</li>
+                <li class="text-lg"><span class="font-mono git-orange">git merge: </span>Mescla branches.</li>
+                <li class="text-lg"><span class="font-mono git-orange">git rm: </span>Remove arquivos do repositório.
+                </li>
+                <li class="text-lg"><span class="font-mono git-orange">git reset: </span>Remove arquivos do staging</li>
+              </ul>
+            </div>
+            <div>
+              <h3 class="text-3xl font-semibold mb-4 git-orange">Comandos relacionados ao GitHub</h3>
+              <ul>
+                <li class="text-lg"><span class="font-mono git-orange">git remote add origin: </span>Conecta o
+                  repositório local ao GitHub</li>
+                <li class="text-lg"><span class="font-mono git-orange">git push -u origin main: </span>Envia o primeiro
+                  commit e define o branch principal</li>
+                <li class="text-lg"><span class="font-mono git-orange">git pull: </span>Sincroniza com o repositório
+                  remoto.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+</body>
+
+</html>
